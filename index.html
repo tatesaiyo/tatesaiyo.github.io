@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>タテ採用｜スマホで撮るだけ。求人の縦動画（ショート動画）づくり</title>
+<meta name="description" content="中小企業の採用ショート動画（TikTok・インスタのリール・YouTubeショート）を、台本づくりから編集までお引き受けします。御社はスマホで撮って送るだけ。素材到着から3営業日以内に初稿。先着3社さまは1本無料。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="タテ採用">
+<meta property="og:title" content="タテ採用｜スマホで撮るだけ。求人が“見られる”縦動画に。">
+<meta property="og:description" content="台本づくりから編集まで。御社はスマホで撮って送るだけ。先着3社さまは1本無料。">
+<meta property="og:image" content="https://tatesaiyo.github.io/logo-512.png">
+<meta property="og:url" content="https://tatesaiyo.github.io/">
+<!-- canonical / og:url は公開先が決まったら置き換える -->
+<link rel="canonical" href="https://tatesaiyo.github.io/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#F7F3EA">
+<link rel="icon" type="image/png" sizes="48x48" href="icon-48.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body id="top">
+
+<!-- ===== 使い回す図柄（はんこ・アイコン・線画） ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="kasure" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="2.4" result="d"/>
+      <feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="8" result="s"/>
+      <feColorMatrix in="s" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.5 1.7" result="m"/>
+      <feComposite in="d" in2="m" operator="in"/>
+    </filter>
+    <symbol id="hanko-tate" viewBox="0 0 100 100">
+      <g filter="url(#kasure)" fill="currentColor">
+        <path fill-rule="evenodd" d="M50 4a46 46 0 1 1 0 92a46 46 0 1 1 0-92zm0 6a40 40 0 1 0 0 80a40 40 0 1 0 0-80z"/>
+        <text x="50" y="47" text-anchor="middle" font-family="Zen Kaku Gothic New, sans-serif" font-weight="900" font-size="34">タ</text>
+        <text x="50" y="80" text-anchor="middle" font-family="Zen Kaku Gothic New, sans-serif" font-weight="900" font-size="34">テ</text>
+      </g>
+    </symbol>
+    <symbol id="hanko-muryo" viewBox="0 0 100 100">
+      <g filter="url(#kasure)" fill="currentColor">
+        <path fill-rule="evenodd" d="M8 8h84v84H8zM14 14v72h72V14z"/>
+        <text x="50" y="47" text-anchor="middle" font-family="Zen Kaku Gothic New, sans-serif" font-weight="900" font-size="31">無</text>
+        <text x="50" y="80" text-anchor="middle" font-family="Zen Kaku Gothic New, sans-serif" font-weight="900" font-size="31">料</text>
+      </g>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-handcheck" viewBox="0 0 40 40"><path d="M20 3.5c9.6-.4 16.8 6.6 16.4 16.2-.3 9.2-8 16.6-17.2 16.2C10.3 35.5 3.2 28.7 3.6 19.4 4 11.3 10 4.6 18.6 3.9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M11.5 20.5c2.3 1.6 4.4 4 5.9 6.3 3.2-6.4 7.9-11.6 12.8-14.9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 20 20"><path d="M4 10h11m-4.5-5L15 10l-4.5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-comment" viewBox="0 0 24 24"><path d="M4.5 11.5c0-3.9 3.4-6.5 7.5-6.5s7.5 2.6 7.5 6.5S16.1 18 12 18c-1 0-1.9-.1-2.8-.4L5.5 19.5l1-3.2c-1.2-1.3-2-2.9-2-4.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M13.5 5.5l6.5 6-6.5 6v-3.6C8.8 13.9 6 15.4 4 19c.6-5.6 3.6-9.4 9.5-9.9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-save" viewBox="0 0 24 24"><path d="M7 4.5h10v15l-5-3.6-5 3.6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <!-- 線画：運転席 -->
+    <symbol id="art-drive" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 70h180M30 70l-10-40h160l-10 40"/><path d="M85 30l-8 40M120 30l6 40" stroke-dasharray="6 9"/><circle cx="100" cy="140" r="52"/><circle cx="100" cy="140" r="14"/><path d="M50 128c16 6 34 8 50 8s34-2 50-8M100 154v38"/><path d="M160 100h22M176 92v16"/></g></symbol>
+    <!-- 線画：工場 -->
+    <symbol id="art-factory" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 180V96l40 22V96l40 22V96l40 22V50h24v130z"/><path d="M146 50V26h16v24M30 146h22M70 146h22M110 146h22"/><path d="M62 64c0-16 12-26 26-26s26 10 26 26zM56 64h64M86 38v-6h4v6"/><circle cx="160" cy="150" r="14"/><path d="M160 130v6M160 164v6M140 150h6M174 150h6"/></g></symbol>
+    <!-- 線画：社長が語る -->
+    <symbol id="art-boss" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M40 186v-36c0-24 26-34 60-34s60 10 60 34v36"/><circle cx="100" cy="76" r="30"/><path d="M84 128l16 22 16-22M100 150v36"/><path d="M134 30h46v30h-24l-10 10v-10h-12z"/><path d="M144 42h26M144 50h16"/></g></symbol>
+  </defs>
+</svg>
+
+<!-- ===== ヘッダー ===== -->
+<header class="hd">
+  <div class="wrap hd__in">
+    <a class="brand" href="#top" aria-label="タテ採用 トップへ">
+      <img src="logo-96.png" alt="" width="44" height="44">
+      <span><span class="brand__name">タテ採用</span><span class="brand__sub">求人のショート動画づくり</span></span>
+    </a>
+    <nav class="hd__nav" aria-label="ページ内">
+      <a href="#sample">サンプル</a>
+      <a href="#shikumi">しくみ</a>
+      <a href="#price">料金</a>
+      <a href="#faq">よくある質問</a>
+    </nav>
+    <a class="btn btn--main hd__cta js-form" href="https://www.addness.com/f/SCoVZRzGV27UvuQcQauVyJ5QpZN-MFWmHtRFsh1mRZw" target="_blank" rel="noopener" data-cta="header"><span>無料で1本<span class="pc">つくってもらう</span></span></a>
+  </div>
+</header>
+
+<main>
+<!-- ===== 1. ヒーロー ===== -->
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="hero__grid">
+      <div class="hero__copy">
+        <p class="chip"><i></i>中小企業の“採用ショート動画”づくり</p>
+        <h1 id="h1">スマホで撮るだけ。<br>求人が<span class="mark">“見られる”<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 13c40-6 90-9 194-5" fill="none" stroke="#E9A08F" stroke-width="9" stroke-linecap="round"/></svg></span><br>縦動画に。</h1>
+        <p class="hero__lead">TikTok・インスタのリール・YouTubeショートに出す採用動画を、<strong>台本づくりから編集まで</strong>お引き受けします。御社がやるのは、台本どおりにスマホで撮って送ることだけ。撮影機材も、編集の知識もいりません。</p>
+        <ul class="points">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>台本はこちらで作成</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>撮影はスマホだけ</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>素材到着から3営業日で初稿</li>
+        </ul>
+        <div class="hero__cta">
+          <a class="btn btn--main js-form" id="hero-cta" href="https://www.addness.com/f/SCoVZRzGV27UvuQcQauVyJ5QpZN-MFWmHtRFsh1mRZw" target="_blank" rel="noopener" data-cta="hero">無料で1本つくってもらう<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <p class="cta-note"><b>先着3社さま限定</b>・30分のオンライン相談から</p>
+        </div>
+        <div class="hero__subs">
+          <a href="#sample">サンプルを見る ↓</a>
+          <a href="mailto:tatesaiyo@gmail.com?subject=%E3%80%90%E3%82%BF%E3%83%86%E6%8E%A1%E7%94%A8%E3%80%91%E8%B3%AA%E5%95%8F%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99">メールで質問する</a>
+        </div>
+      </div>
+
+      <div class="hero__phone">
+        <span class="hanko" aria-hidden="true"><svg><use href="#hanko-tate"/></svg></span>
+        <!-- 実際のサンプル動画（mp4, 9:16）ができたら、下の .screen の中に
+             <video src="assets/sample.mp4" autoplay muted loop playsinline poster="..."></video>
+             を入れ、.clip の3つを消して差し替える -->
+        <div class="phone" id="mock" role="img" aria-label="サンプルショート動画のイメージ。ドライバーあるある、工場の1日、社長が語る うちの自慢 の3本が、テロップ付きで順に再生されます。">
+          <div class="screen">
+            <span class="imgtag">イメージ</span>
+            <div class="clip clip--drive is-on" data-clip="0">
+              <div class="clip__bg"><svg><use href="#art-drive"/></svg></div>
+              <p class="hook"><span>ドライバーあるある</span></p>
+              <div class="caps">
+                <p class="cap is-on">信号が全部<br><em>青</em>だった日</p>
+                <p class="cap">それ、<br><em>ちょっと嬉しい</em></p>
+                <p class="cap">分かる人は<br><em>いいね</em>で</p>
+              </div>
+            </div>
+            <div class="clip clip--factory" data-clip="1">
+              <div class="clip__bg"><svg><use href="#art-factory"/></svg></div>
+              <p class="hook"><span>工場の1日</span></p>
+              <div class="caps">
+                <p class="cap"><em>8:30</em><br>朝礼からスタート</p>
+                <p class="cap">お昼は<br><em>みんなで</em></p>
+                <p class="cap"><em>定時</em>で<br>帰れます</p>
+              </div>
+            </div>
+            <div class="clip clip--boss" data-clip="2">
+              <div class="clip__bg"><svg><use href="#art-boss"/></svg></div>
+              <p class="hook"><span>社長が語る、</span><br><span>うちの自慢</span></p>
+              <div class="caps">
+                <p class="cap">うちの<br><em>自慢</em>は…</p>
+                <p class="cap">新人に<br><em>先輩がつく</em>こと</p>
+                <p class="cap">一緒に<br><em>働きませんか</em></p>
+              </div>
+            </div>
+            <div class="side" aria-hidden="true">
+              <span><svg><use href="#i-heart"/></svg>いいね</span>
+              <span><svg><use href="#i-comment"/></svg>コメ</span>
+              <span><svg><use href="#i-save"/></svg>保存</span>
+              <span><svg><use href="#i-share"/></svg>共有</span>
+            </div>
+            <p class="meta" aria-hidden="true"><b>@御社のアカウント</b><small>#採用 #求人 #地元で働く</small></p>
+            <div class="bar" aria-hidden="true"><i></i></div>
+          </div>
+        </div>
+        <div class="tabs" role="group" aria-label="サンプルを切り替える">
+          <button type="button" data-go="0" aria-pressed="true">あるある</button>
+          <button type="button" data-go="1" aria-pressed="false">1日密着</button>
+          <button type="button" data-go="2" aria-pressed="false">社長が語る</button>
+        </div>
+        <p class="hero__note">※ 動きのイメージです（実際の納品物ではありません）</p>
+      </div>
+    </div>
+
+    <div class="gyoshu">
+      <p>たとえば、こんな業種の会社に</p>
+      <ul>
+        <li>運送</li><li>建設・工務店</li><li>介護</li><li>警備</li><li>製造</li><li>旅館・ホテル</li><li>美容室</li><li>歯科</li><li>飲食</li><li>保育</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 2. 悩み ===== -->
+<section class="sec sec--white" aria-labelledby="h-nayami">
+  <div class="wrap">
+    <p class="eyebrow">こんなお悩み、ありませんか</p>
+    <h2 class="h2" id="h-nayami">求人を出しても、応募が来ない。<br>それ、会社の“良さ”が<br class="sp">見えていないだけ<br class="sp">かもしれません。</h2>
+    <ul class="worries">
+      <li class="memo rv"><svg aria-hidden="true"><use href="#i-handcheck"/></svg><p>求人サイトに出しても、似た求人に埋もれてしまう</p></li>
+      <li class="memo rv"><svg aria-hidden="true"><use href="#i-handcheck"/></svg><p>職場の雰囲気や、働く人の顔が伝わらない</p></li>
+      <li class="memo rv"><svg aria-hidden="true"><use href="#i-handcheck"/></svg><p>SNSを始めたけど、何を撮ればいいか分からない</p></li>
+      <li class="memo rv"><svg aria-hidden="true"><use href="#i-handcheck"/></svg><p>動画を作る時間も、担当する人もいない</p></li>
+    </ul>
+    <p class="worries__end">ひとつでも当てはまったら、<br class="sp">タテ採用がお手伝いできます。</p>
+    <p style="text-align:center"><a class="textlink js-form" href="https://www.addness.com/f/SCoVZRzGV27UvuQcQauVyJ5QpZN-MFWmHtRFsh1mRZw" target="_blank" rel="noopener" data-cta="nayami">無料で1本つくってもらう<svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+  </div>
+</section>
+
+<!-- ===== 3. なぜ縦の動画 ===== -->
+<section class="sec" aria-labelledby="h-why">
+  <div class="wrap">
+    <p class="eyebrow">なぜ、縦の動画なのか</p>
+    <h2 class="h2" id="h-why">求人票より先に、<br>“会社の動画”を見て<br class="sp">決める人が増えています。</h2>
+    <ol class="why">
+      <li class="rv"><span class="num" aria-hidden="true">一</span><h3>フォロワーがいなくても届く</h3><p>ショート動画は「おすすめ」で、地域や業界に興味のある人に流れます。</p></li>
+      <li class="rv"><span class="num" aria-hidden="true">二</span><h3>会社名で調べられた時の<wbr>“安心材料”に</h3><p>応募を迷う人は、会社名でSNSを調べます。働く人の顔と雰囲気が見えると安心につながります。</p></li>
+      <li class="rv"><span class="num" aria-hidden="true">三</span><h3>消えずに、積み上がる</h3><p>掲載期間が終わると消える求人広告と違い、動画は出した分だけ残ります。</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== 4. しくみ ===== -->
+<section class="sec sec--white" id="shikumi" aria-labelledby="h-shikumi">
+  <div class="wrap">
+    <p class="eyebrow">しくみ・3ステップ</p>
+    <h2 class="h2" id="h-shikumi">御社がやるのは、<br>スマホで撮って<br class="sp">送ることだけ。</h2>
+    <ol class="steps">
+      <li class="step rv">
+        <div>
+          <p class="step__n">1<small>台本をお届け</small></p>
+          <h3>3案から選ぶだけ</h3>
+          <p>御社の業種で伸びている作り方を調べ、3案ご提案。選んだ案の台本（セリフ・画面の文字まで）と“撮る物リスト”をお送りします。</p>
+        </div>
+        <div class="mini" aria-hidden="true"><svg viewBox="0 0 60 90"><g fill="none" stroke="#1F2328" stroke-width="2.5" stroke-linecap="round"><path d="M8 10h44M8 22h36M8 34h40"/><path d="M8 50h6M20 50h28M8 62h6M20 62h22M8 74h6M20 74h26" stroke="#C8432F"/></g></svg></div>
+      </li>
+      <li class="step rv">
+        <div>
+          <p class="step__n">2<small>スマホで撮影</small></p>
+          <h3>いつものスマホで撮る</h3>
+          <p>リストどおりに撮るだけ。素材はLINEやGoogleドライブで送れます。</p>
+        </div>
+        <div class="mini" aria-hidden="true"><svg viewBox="0 0 60 90"><g fill="none" stroke="#1F2328" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="28" width="36" height="28" rx="4"/><circle cx="30" cy="42" r="8"/><circle cx="30" cy="42" r="3" fill="#C8432F" stroke="none"/><path d="M22 28l3-5h10l3 5"/><path d="M14 72h32" stroke="#C8432F"/></g></svg></div>
+      </li>
+      <li class="step rv">
+        <div>
+          <p class="step__n">3<small>編集してお届け</small></p>
+          <h3>3営業日以内に初稿。<br>御社のアカウントで投稿</h3>
+          <p>素材が届いてから3営業日以内に初稿。修正1回のあと、そのまま投稿できる形で納品します。</p>
+        </div>
+        <div class="mini" aria-hidden="true"><svg viewBox="0 0 60 90"><g fill="none" stroke="#1F2328" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14h40M10 76h40" opacity=".35"/><rect x="10" y="44" width="40" height="13" rx="2" fill="#FFD84A" stroke="none"/><path d="M16 50.5h28" stroke-width="3"/><path d="M24 24l14 8-14 8z" fill="#1F2328"/></g></svg></div>
+      </li>
+    </ol>
+
+    <div class="share rv">
+      <table>
+        <caption class="sr">タテ採用がやることと、御社にお願いすることの比較</caption>
+        <thead><tr><th scope="col">タテ採用がやること</th><th scope="col">御社にお願いすること</th></tr></thead>
+        <tbody>
+          <tr><td>業種で伸びている作り方を調べ、3案をご提案</td><td>3案から1つ選ぶ</td></tr>
+          <tr><td>台本づくり（セリフ・画面の文字まで）</td><td class="empty">—</td></tr>
+          <tr><td>何を・どこで・どう撮るかの一覧をお渡し</td><td>一覧どおりにスマホで撮る</td></tr>
+          <tr><td>編集（カット・テロップ・音・効果）</td><td>素材を送る</td></tr>
+          <tr><td>TikTok・リール・YouTubeショートに合わせて納品</td><td class="empty">—</td></tr>
+          <tr><td>1本ごとに1回の修正</td><td class="empty">—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="share__cap">撮影の機材も、編集のソフトもいりません。</p>
+
+    <div class="cta-inline">
+      <a class="btn btn--main js-form" href="https://www.addness.com/f/SCoVZRzGV27UvuQcQauVyJ5QpZN-MFWmHtRFsh1mRZw" target="_blank" rel="noopener" data-cta="shikumi">無料で1本つくってもらう<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <ul class="micro"><li>撮影機材は不要です</li><li>30分のオンライン相談から</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5. サンプル／作れる動画のタイプ ===== -->
+<section class="sec" id="sample" aria-labelledby="h-sample">
+  <div class="wrap">
+    <p class="eyebrow">サンプル</p>
+    <h2 class="h2" id="h-sample">たとえば、<br class="sp">こんな動画が作れます。</h2>
+    <p class="lead">同じ業種の会社で実際に再生されている動画の作り方を調べ、御社に合う3案をご提案します。</p>
+
+    <ul class="types" aria-label="作れる動画のタイプ（横にスクロールできます）">
+      <li class="type">
+        <div class="phone phone--s" aria-hidden="true"><div class="screen clip--drive"><span class="imgtag">イメージ</span><p class="hook"><span>あるある</span></p><div class="caps"><p class="cap">それ<br><em>分かる！</em></p></div></div></div>
+        <div><h3>仕事のあるある</h3><p>現場の「分かる！」を短い寸劇に。同業の人にも広がりやすい作り方です。</p></div>
+      </li>
+      <li class="type">
+        <div class="phone phone--s" aria-hidden="true"><div class="screen clip--factory"><span class="imgtag">イメージ</span><p class="hook"><span>1日密着</span></p><div class="caps"><p class="cap"><em>8:30</em><br>出社</p></div></div></div>
+        <div><h3>1日に密着するvlog</h3><p>出社から帰るまでを時間ごとに。働き方や休みの取り方が伝わります。</p></div>
+      </li>
+      <li class="type">
+        <div class="phone phone--s" aria-hidden="true"><div class="screen clip--boss"><span class="imgtag">イメージ</span><p class="hook"><span>社長が語る</span></p><div class="caps"><p class="cap">大事に<br><em>してること</em></p></div></div></div>
+        <div><h3>社長・上司が語る</h3><p>どんな人の下で働くのか。人柄と、会社が大事にしていることが伝わります。</p></div>
+      </li>
+      <li class="type">
+        <div class="phone phone--s" aria-hidden="true"><div class="screen clip--drive"><span class="imgtag">イメージ</span><p class="hook"><span>社員紹介</span></p><div class="caps"><p class="cap">入社<br><em>3年目</em>です</p></div></div></div>
+        <div><h3>社員を一人ずつ紹介</h3><p>先輩の顔と一言を、テンポよく。「この人たちと働くんだ」が見えます。</p></div>
+      </li>
+      <li class="type">
+        <div class="phone phone--s" aria-hidden="true"><div class="screen clip--factory"><span class="imgtag">イメージ</span><p class="hook"><span>仕事の裏側</span></p><div class="caps"><p class="cap">開店前の<br><em>仕込み</em></p></div></div></div>
+        <div><h3>仕事の裏側</h3><p>お客さまからは見えない準備や仕込みを。仕事への誇りが伝わります。</p></div>
+      </li>
+      <li class="type">
+        <div class="phone phone--s" aria-hidden="true"><div class="screen clip--boss"><span class="imgtag">イメージ</span><p class="hook"><span>入ったら得</span></p><div class="caps"><p class="cap">資格の<br><em>支援</em>あり</p></div></div></div>
+        <div><h3>入ったら得する理由</h3><p>休み・手当・資格の支援などを、テンポよく。数字は御社からいただいた物だけを使います。</p></div>
+      </li>
+    </ul>
+    <p class="swipe-hint" aria-hidden="true">← 横にスワイプで、ほかのタイプ →</p>
+
+    <div class="kaonashi rv">
+      <h3>顔出しNGの社員がいても<br class="sp">大丈夫です。</h3>
+      <ul><li>手元だけ</li><li>後ろ姿</li><li>声だけ</li><li>テロップで</li></ul>
+    </div>
+
+    <div class="ba rv">
+      <h3>同じ求人でも、<br class="sp">見え方がここまで変わります。</h3>
+      <div class="ba__grid">
+        <div class="ba__col">
+          <p class="ba__label">文字だけの求人票</p>
+          <div class="kyujin" aria-label="文字だけの求人票の例">
+            <b>ドライバー募集</b>
+            <dl><dt>職種</dt><dd>中型ドライバー</dd><dt>給与</dt><dd>月給 ◯◯万円〜</dd><dt>勤務</dt><dd>8:00〜17:00</dd><dt>休日</dt><dd>週休2日</dd><dt>待遇</dt><dd>各種保険完備</dd><dt>資格</dt><dd>中型免許</dd></dl>
+            <p style="margin-top:6px">アットホームな職場です。未経験の方も歓迎します。</p>
+          </div>
+        </div>
+        <svg class="ba__arrow" viewBox="0 0 28 28" aria-hidden="true"><path d="M3 14h20m-7-8l8 8-8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div class="ba__col">
+          <p class="ba__label">縦動画にすると</p>
+          <div class="phone phone--s" aria-label="同じ内容を縦動画にしたイメージ" role="img"><div class="screen clip--drive"><span class="imgtag">イメージ</span><div class="clip__bg"><svg><use href="#art-drive"/></svg></div><p class="hook"><span>先輩の1日</span></p><div class="caps"><p class="cap"><em>17時</em>には<br>家に着く</p></div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 6. スマホだけで十分 ===== -->
+<section class="sec sec--white" aria-labelledby="h-sumaho">
+  <div class="wrap">
+    <p class="eyebrow">撮影について</p>
+    <h2 class="h2" id="h-sumaho">カメラマンも、<br class="sp">高い機材も、いりません。</h2>
+    <p class="lead">ショート動画はスマホで見られる物。きれいすぎる映像より、“その職場らしさ”が伝わる方が見てもらえます。明るさ・縦向き・手ぶれ・音のコツは、撮る物リストで1つずつお伝えします。</p>
+    <ul class="tips">
+      <li class="tip rv"><figure><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="30" height="36" rx="2"/><path d="M23 8v36M8 26h30"/><circle cx="23" cy="26" r="5" stroke="#C8432F"/><rect x="40" y="30" width="16" height="28" rx="3"/><path d="M46 34h4"/></g></svg></figure><p>窓に向かって<br>撮る</p></li>
+      <li class="tip rv"><figure><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="6" width="24" height="46" rx="4"/><path d="M29 10h6"/><path d="M10 30c-2-6 0-12 5-16M54 30c2-6 0-12-5-16" stroke="#C8432F"/><path d="M12 58h40" opacity=".4"/></g></svg></figure><p>縦に持つ</p></li>
+      <li class="tip rv"><figure><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="36" r="20"/><path d="M26 8h12M32 8v8"/><path d="M32 36V24" stroke="#C8432F"/></g><text x="32" y="49" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor" font-family="Noto Sans JP, sans-serif">3秒</text></svg></figure><p>3秒止めて<br>から話す</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 7. 料金 ===== -->
+<!-- 料金：公開前に本人確認 -->
+<section class="sec price" id="price" aria-labelledby="h-price">
+  <div class="wrap">
+    <p class="eyebrow">料金</p>
+    <h2 class="h2" id="h-price">まずは1本、<br class="sp">無料でお試しください。</h2>
+    <p class="lead">続ける場合は、月8本の定額です。撮影クルーを呼ぶ制作と違い、出張費・機材費はかかりません。</p>
+    <div class="plans">
+      <div class="plan rv">
+        <span class="hanko" aria-hidden="true"><svg><use href="#hanko-muryo"/></svg></span>
+        <p class="plan__tag">先着3社さま</p>
+        <h3>はじめての1本</h3>
+        <p class="plan__price">無料</p>
+        <ul>
+          <li>台本1本＋編集1本＋修正1回</li>
+          <li>30分のオンライン相談から</li>
+        </ul>
+        <p class="plan__cond">条件：事例としてご紹介させていただくことと、ご感想をいただくこと</p>
+        <a class="btn btn--main btn--block js-form" href="https://www.addness.com/f/SCoVZRzGV27UvuQcQauVyJ5QpZN-MFWmHtRFsh1mRZw" target="_blank" rel="noopener" data-cta="price">無料で1本つくってもらう<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="plan rv">
+        <p class="plan__tag">続ける場合</p>
+        <h3>月8本プラン</h3>
+        <p class="plan__price">59,800円<small>／月（税込）</small></p>
+        <ul>
+          <li>台本8本＋編集8本＋各1回の修正</li>
+          <li>週2本ペースで投稿できます</li>
+          <li>選んでいただいた案を中心に、残りの案も織り交ぜます</li>
+          <li>翌月分の台本を先にお送りするので、撮る日を決めやすくなります</li>
+        </ul>
+      </div>
+    </div>
+    <div class="price__notes">
+      <dl class="price__terms">
+        <div><dt>最低契約期間</dt><dd>ありません（1か月ごとのご契約です）</dd></div>
+        <div><dt>解約</dt><dd>やめたい月の前月末日までに、メールまたはLINEでご連絡ください。連絡がなければ1か月ごとに自動で更新されます</dd></div>
+        <div><dt>違約金</dt><dd>ありません</dd></div>
+        <div><dt>追加の動画</dt><dd>月8本を超える分は、1本9,000円（税込）です</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 8. よくある質問 ===== -->
+<section class="sec" id="faq" aria-labelledby="h-faq">
+  <div class="wrap">
+    <p class="eyebrow">よくある質問</p>
+    <h2 class="h2" id="h-faq">ご相談の前に、<br class="sp">よく聞かれること。</h2>
+    <div class="faq">
+      <details><summary>必ずバズりますか。</summary><p class="a">再生数のお約束はできません。同じ業種で実際に伸びている作り方をもとに作るので、見てもらいやすい形でお渡しします。</p></details>
+      <details><summary>顔を出したくない社員がいても作れますか。</summary><p class="a">作れます。手元・後ろ姿・声だけ・テロップなど、顔を出さない作り方もご提案します。</p></details>
+      <details><summary>撮影に来てもらえますか。</summary><p class="a">撮影は、御社のスマホでお願いしています。何を・どこで・どう撮るかの一覧をお渡しするので、初めての方でも撮れます。</p></details>
+      <details><summary>投稿やアカウントの運用もお願いできますか。</summary><p class="a">タテ採用がお手伝いするのは、台本づくりと編集までです。投稿は御社のアカウントからお願いしています。</p></details>
+      <details><summary>給料や休みの数字は、どう扱いますか。</summary><p class="a">動画に出す給料・休み・手当などの数字は、御社からいただいたものだけを使います。こちらで作った数字は入れません。</p></details>
+      <details><summary>素材はどうやって送ればいいですか。</summary><p class="a">LINEで送っていただけます。長い動画は、ギガファイル便やGoogleドライブなどの受け渡しサービスもお使いいただけます。</p></details>
+      <details><summary>どのSNSに使えますか。</summary><p class="a">TikTok・インスタのリール・YouTubeショートに、そのまま投稿できる縦の動画でお渡しします。</p></details>
+      <details><summary>途中でやめられますか。</summary><p class="a">やめられます。最低契約期間はありません。やめたい月の前月末日までにご連絡ください。違約金もかかりません。連絡がなければ1か月ごとに自動で更新されます。</p></details>
+      <details><summary>月8本より多く作れますか。</summary><p class="a">作れます。月8本を超える分は、1本9,000円（税込）です。</p></details>
+      <details><summary>どんな業種でも大丈夫ですか。</summary><p class="a">運送、建設・工務店、介護、警備、製造、旅館・ホテル、美容室、歯科、飲食、保育などの会社を想定しています。ほかの業種の方も、まずはご相談ください。</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 9. 代表あいさつ ===== -->
+<section class="sec sec--white" aria-labelledby="h-about">
+  <div class="wrap">
+    <p class="eyebrow">代表あいさつ</p>
+    <div class="about">
+      <div class="about__body">
+        <h2 class="h2" id="h-about">はじめまして。<br>タテ採用の高橋陽人です。</h2>
+        <p style="margin-top:20px">いい会社ほど、求人の文章だけでは良さが伝わりません。働いている人の顔、現場の空気、仕事の誇り。それを一番まっすぐ届けられるのが、スマホで見る縦の動画だと考えています。</p>
+        <p>タテ採用では、業種ごとに実際に伸びている動画の作り方を調べ、御社に合わせた台本をつくり、編集します。忙しい現場の手を止めずに、採用の動画を続けられる形をつくります。</p>
+        <div class="sign">
+          <span class="hanko" aria-hidden="true"><svg><use href="#hanko-tate"/></svg></span>
+          <p><small>タテ採用 代表</small><span class="hand">高橋 陽人</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 10. 最終CTA ===== -->
+<section class="final" id="contact" aria-labelledby="h-contact">
+  <div class="wrap">
+    <div class="final__box">
+      <span class="hanko" aria-hidden="true"><svg><use href="#hanko-muryo"/></svg></span>
+      <h2 class="h2" id="h-contact">まずは1本、<br class="sp">無料で作ってみませんか？</h2>
+      <p>先着3社さまは、1本無料でお作りします。業種と会社名を添えて、お気軽にご連絡ください。30分のオンライン相談から始めます。</p>
+      <div class="final__btns">
+        <!-- 申込みフォーム：Addnessのお問い合わせフォーム（別タブで開く） -->
+        <a class="btn btn--main js-form" id="final-form" href="https://www.addness.com/f/SCoVZRzGV27UvuQcQauVyJ5QpZN-MFWmHtRFsh1mRZw" target="_blank" rel="noopener" data-cta="final">無料で1本つくってもらう（申込みフォーム）<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--sub" href="mailto:tatesaiyo@gmail.com?subject=%E3%80%90%E3%82%BF%E3%83%86%E6%8E%A1%E7%94%A8%E3%80%91%E7%84%A1%E6%96%99%E3%81%AE1%E6%9C%AC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84&amp;body=%E3%82%BF%E3%83%86%E6%8E%A1%E7%94%A8%20%E9%AB%98%E6%A9%8B%E3%81%95%E3%81%BE%0A%0A%E7%84%A1%E6%96%99%E3%81%AE1%E6%9C%AC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%0A%0A%E4%BC%9A%E7%A4%BE%E5%90%8D%EF%BC%9A%0A%E6%A5%AD%E7%A8%AE%EF%BC%9A%0A%E3%81%94%E6%8B%85%E5%BD%93%E8%80%85%E5%90%8D%EF%BC%9A%0A%E6%8E%A1%E3%82%8A%E3%81%9F%E3%81%84%E8%81%B7%E7%A8%AE%EF%BC%9A%0A%E3%81%94%E5%B8%8C%E6%9C%9B%E3%81%AE%E7%9B%B8%E8%AB%87%E6%97%A5%E6%99%82%EF%BC%88%E7%AC%AC1%E3%80%9C%E7%AC%AC3%E5%B8%8C%E6%9C%9B%EF%BC%89%EF%BC%9A%0A%0A">メールで相談する</a>
+        <span class="todo-wrap" style="color:var(--ink-2)">件名と書き方の見本が入った状態でメールが開きます</span>
+        <!-- LINE公式アカウント（友だち追加） -->
+        <a class="btn btn--line" href="https://lin.ee/UI4PnEm" target="_blank" rel="noopener">LINEで相談する</a>
+      </div>
+      <ul class="micro"><li>無理な営業はいたしません</li><li>撮影機材は不要です</li></ul>
+      <p class="mailtext">メール：<a href="mailto:tatesaiyo@gmail.com">tatesaiyo@gmail.com</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap ft__in">
+    <p class="ft__brand"><img src="logo-96.png" alt="" width="32" height="32" loading="lazy">© タテ採用　事業者向けサービスです</p>
+    <a href="privacy/">プライバシーポリシー・運営者情報</a>
+  </div>
+</footer>
+
+<!-- スマホ用 画面下の固定ボタン -->
+<div class="fixcta" id="fixcta" aria-hidden="true">
+  <a class="btn btn--main js-form" href="https://www.addness.com/f/SCoVZRzGV27UvuQcQauVyJ5QpZN-MFWmHtRFsh1mRZw" target="_blank" rel="noopener" data-cta="fixed" tabindex="-1">無料で1本つくってもらう<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <small>先着3社さま限定・30分のオンライン相談から</small>
+</div>
+
+<script src="assets/main.js" defer></script>
+</body>
+</html>
