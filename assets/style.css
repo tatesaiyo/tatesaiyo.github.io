@@ -3,8 +3,8 @@
    スマホ（390px）基準 → 広い画面へ
    ========================================================= */
 :root{
-  --paper:#F7F3EA; --white:#FFFDF8; --ink:#1F2328; --ink-2:#5B5F66; --line:#E3DCCD;
-  --shu:#C8432F; --shu-dk:#A8361F; --ai:#1E3A5F; --ai-dk:#16304F; --wakakusa:#2EA88A;
+  --paper:#F4F8FC; --white:#FFFFFF; --ink:#111111; --ink-2:#5A6272; --line:#DCE6F2;
+  --shu:#1F78D1; --shu-dk:#1660AC; --ai:#13294B; --ai-dk:#0D1F3A; --wakakusa:#5EA6EE;
   --telop:#FFD84A;
   --f-head:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",sans-serif;
   --f-body:"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",sans-serif;
@@ -19,7 +19,7 @@ body{
   margin:0;overflow-x:hidden;
   background-color:var(--paper);
   /* うっすら和紙の繊維（SVGノイズ・透明度4%） */
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .18 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='.07'/%3E%3C/svg%3E");
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .25 0 0 0 0 .33 0 0 0 0 .45 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='.07'/%3E%3C/svg%3E");
   color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.8;letter-spacing:.03em;font-weight:400;
 }
 h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
@@ -71,7 +71,7 @@ div.todo,p.todo{display:block;padding:14px 16px;line-height:1.7}
 .hanko svg{width:100%;height:100%}
 
 /* ---------- ヘッダー ---------- */
-.hd{position:sticky;top:0;z-index:50;background:rgba(247,243,234,.96);border-bottom:1px solid var(--line)}
+.hd{position:sticky;top:0;z-index:50;background:rgba(244,248,252,.96);border-bottom:1px solid var(--line)}
 .hd__in{display:flex;align-items:center;gap:12px;height:60px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto;min-width:0}
 .brand img{width:36px;height:36px;border-radius:8px}
@@ -87,7 +87,7 @@ div.todo,p.todo{display:block;padding:14px 16px;line-height:1.7}
 .chip i{width:8px;height:8px;border-radius:50%;background:var(--shu)}
 .hero h1{margin-top:14px;font-family:var(--f-head);font-weight:900;font-size:32px;line-height:1.38;letter-spacing:.02em;word-break:keep-all}
 .hero__lead{margin-top:14px;font-size:15.5px;line-height:1.8;color:var(--ink)}
-.hero__lead strong{background:linear-gradient(transparent 62%,#F6D9C9 62%);font-weight:700}
+.hero__lead strong{background:linear-gradient(transparent 62%,#D3E6FA 62%);font-weight:700}
 .points{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .points li{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:700;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:4px 10px 4px 8px}
 .points svg{width:18px;height:18px;color:var(--wakakusa);flex:none}
@@ -113,10 +113,10 @@ div.todo,p.todo{display:block;padding:14px 16px;line-height:1.7}
 .clip{position:absolute;inset:0;opacity:0;transition:opacity .35s}
 .clip.is-on{opacity:1}
 .clip__bg{position:absolute;inset:0}
-.clip__bg svg{position:absolute;left:50%;top:52%;width:86%;transform:translate(-50%,-50%);color:rgba(255,253,248,.24)}
+.clip__bg svg{position:absolute;left:50%;top:52%;width:86%;transform:translate(-50%,-50%);color:rgba(255,255,255,.24)}
 .clip--drive{background:#2B3A4E}
-.clip--factory{background:#4A4034}
-.clip--boss{background:#2F4038}
+.clip--factory{background:#3A4350}
+.clip--boss{background:#2B3A4E}
 .hook{position:absolute;top:17%;left:5%;right:5%;text-align:center;font-family:var(--f-head);font-weight:900;font-size:calc(var(--w)*.074);line-height:1.5;white-space:nowrap}
 .hook span{display:inline;background:var(--telop);color:var(--ink);padding:.12em .4em;box-decoration-break:clone;-webkit-box-decoration-break:clone;border-radius:3px}
 .caps{position:absolute;left:6%;right:16%;bottom:22%;min-height:4em;display:grid;place-items:end center}
@@ -152,15 +152,15 @@ div.todo,p.todo{display:block;padding:14px 16px;line-height:1.7}
 .memo{position:relative;background:var(--white);border:1px solid var(--line);border-radius:4px;padding:16px 16px 16px 56px;box-shadow:0 1px 0 var(--line)}
 .memo:nth-child(odd){transform:rotate(-.6deg)}
 .memo:nth-child(even){transform:rotate(.5deg)}
-.memo::after{content:"";position:absolute;top:-7px;left:50%;width:60px;height:14px;background:rgba(200,67,47,.14);transform:translateX(-50%) rotate(-2deg)}
+.memo::after{content:"";position:absolute;top:-7px;left:50%;width:60px;height:14px;background:rgba(31,120,209,.14);transform:translateX(-50%) rotate(-2deg)}
 .memo svg{position:absolute;left:14px;top:14px;width:30px;height:30px;color:var(--shu)}
 .memo p{font-weight:700;font-size:16.5px;line-height:1.6}
 .worries__end{margin-top:32px;text-align:center;font-family:var(--f-head);font-weight:700;font-size:18px;line-height:1.7}
 
 /* ---------- なぜ縦 ---------- */
 .why{display:grid;gap:16px;margin-top:28px}
-.why li{display:grid;grid-template-columns:44px 1fr;gap:4px 14px;padding:18px 0;border-top:1px dashed #CFC5B0}
-.why li:last-child{border-bottom:1px dashed #CFC5B0}
+.why li{display:grid;grid-template-columns:44px 1fr;gap:4px 14px;padding:18px 0;border-top:1px dashed #C3D0DF}
+.why li:last-child{border-bottom:1px dashed #C3D0DF}
 .why .num{grid-row:span 2;font-family:var(--f-hand);font-weight:600;font-size:30px;line-height:1;color:var(--shu)}
 .why h3{font-family:var(--f-head);font-weight:700;font-size:18px;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
 .why p{color:var(--ink-2);font-size:15.5px}
@@ -178,11 +178,11 @@ div.todo,p.todo{display:block;padding:14px 16px;line-height:1.7}
 .share table{width:100%;border-collapse:collapse;table-layout:fixed}
 .share th{font-family:var(--f-head);font-weight:900;font-size:14px;padding:12px 10px;word-break:keep-all;text-align:left;line-height:1.4}
 .share th:first-child{background:var(--ai);color:#fff}
-.share th:last-child{background:#EFE8DA}
+.share th:last-child{background:#E6EEF8}
 .share td{padding:10px;font-size:14.5px;line-height:1.6;border-top:1px solid var(--line);vertical-align:top}
 .share td:first-child{border-right:1px solid var(--line)}
 .share td:last-child{color:var(--ink);font-weight:700}
-.share td.empty{color:#B9B09E;font-weight:400}
+.share td.empty{color:#A7B4C4;font-weight:400}
 .share__cap{margin-top:12px;font-size:14px;color:var(--ink-2)}
 
 /* ---------- サンプル ---------- */
@@ -220,7 +220,7 @@ div.todo,p.todo{display:block;padding:14px 16px;line-height:1.7}
 
 /* ---------- 料金（藍の帯） ---------- */
 .price{background:var(--ai);color:#fff}
-.price .eyebrow{color:#F4B4A6}
+.price .eyebrow{color:#A9CFF5}
 .price .lead{color:#D9E1EC}
 .plans{display:grid;gap:20px;margin-top:32px}
 .plan{position:relative;background:var(--white);color:var(--ink);border-radius:8px;padding:24px 20px}
@@ -273,14 +273,14 @@ div.todo,p.todo{display:block;padding:14px 16px;line-height:1.7}
 .mailtext a{font-weight:700;overflow-wrap:anywhere}
 
 /* ---------- フッター ---------- */
-.ft{background:var(--ink);color:#D6D2C8;padding:32px 0 calc(96px + env(safe-area-inset-bottom));font-size:14px}
+.ft{background:var(--ink);color:#D2D9E2;padding:32px 0 calc(96px + env(safe-area-inset-bottom));font-size:14px}
 .ft__in{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}
 .ft a{color:#fff;min-height:44px;display:inline-flex;align-items:center}
 .ft__brand{display:flex;align-items:center;gap:10px}
 .ft__brand img{width:32px;height:32px;border-radius:6px}
 
 /* ---------- スマホ固定CTA ---------- */
-.fixcta{position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,253,248,.97);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s}
+.fixcta{position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s}
 .fixcta.is-on{transform:none}
 .fixcta .btn{width:100%;min-height:52px;font-size:16px}
 .fixcta small{display:block;text-align:center;font-size:12.5px;color:var(--ink-2);margin-top:2px;line-height:1.4}
@@ -330,7 +330,7 @@ div.todo,p.todo{display:block;padding:14px 16px;line-height:1.7}
   .memo{padding:56px 18px 22px}
   .memo svg{left:18px;top:18px}
   .why{grid-template-columns:repeat(3,1fr);gap:32px}
-  .why li{grid-template-columns:1fr;border-bottom:1px dashed #CFC5B0;padding:24px 0}
+  .why li{grid-template-columns:1fr;border-bottom:1px dashed #C3D0DF;padding:24px 0}
   .why .num{grid-row:auto;margin-bottom:6px}
   .steps{grid-template-columns:repeat(3,1fr);gap:20px}
   .step{grid-template-columns:1fr;padding:24px}
