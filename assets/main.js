@@ -11,58 +11,19 @@
     }
   });
 
-  /* 2. ヒーローのサンプルショート：テロップ切替＋再生バー＋3本ループ */
-  var mock = document.getElementById('mock');
-  if (mock) {
-    var clips = mock.querySelectorAll('.clip');
-    var bar = mock.querySelector('.bar i');
-    var tabs = document.querySelectorAll('.tabs button');
-    var CAP_MS = 1700;
-    var cur = 0, step = 0, timer = null, t0 = 0, raf = null;
-
-    function show(ci, si) {
-      clips.forEach(function (c, i) { c.classList.toggle('is-on', i === ci); });
-      var caps = clips[ci].querySelectorAll('.cap');
-      caps.forEach(function (c, i) {
-        c.classList.remove('is-on');
-        if (i === si) { void c.offsetWidth; c.classList.add('is-on'); }
-      });
-      tabs.forEach(function (b, i) { b.setAttribute('aria-pressed', i === ci ? 'true' : 'false'); });
-    }
-    function total(ci) { return clips[ci].querySelectorAll('.cap').length * CAP_MS; }
-    function tickBar() {
-      var p = Math.min(1, (performance.now() - t0) / total(cur));
-      if (bar) bar.style.width = (p * 100) + '%';
-      raf = requestAnimationFrame(tickBar);
-    }
-    function next() {
-      step++;
-      if (step >= clips[cur].querySelectorAll('.cap').length) {
-        step = 0; cur = (cur + 1) % clips.length; t0 = performance.now();
-      }
-      show(cur, step);
-    }
-    function play(ci) {
-      clearInterval(timer); cancelAnimationFrame(raf);
-      cur = ci; step = 0; t0 = performance.now();
-      show(cur, 0);
-      if (reduce) { if (bar) bar.style.width = '35%'; return; }
-      timer = setInterval(next, CAP_MS);
-      tickBar();
-    }
+  /* 2. 最初の画面のサンプル：タブで参考動画（TikTokの埋め込み）を切り替える */
+  var player = document.getElementById('mock-player');
+  var who = document.getElementById('mock-who');
+  if (player) {
+    var tabs = document.querySelectorAll('.hero__phone .tabs button');
     tabs.forEach(function (b) {
-      b.addEventListener('click', function () { play(+b.getAttribute('data-go')); });
+      b.addEventListener('click', function () {
+        tabs.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        player.src = 'https://www.tiktok.com/player/v1/' + b.getAttribute('data-vid') +
+          '?music_info=0&description=0&rel=0&loop=1&autoplay=1&muted=1';
+        if (who) who.textContent = b.getAttribute('data-who');
+      });
     });
-    play(0);
-    // 画面外のときは止める
-    if ('IntersectionObserver' in window && !reduce) {
-      new IntersectionObserver(function (es) {
-        es.forEach(function (e) {
-          if (e.isIntersecting) { if (!timer) { t0 = performance.now() - step * CAP_MS; timer = setInterval(next, CAP_MS); tickBar(); } }
-          else { clearInterval(timer); timer = null; cancelAnimationFrame(raf); }
-        });
-      }).observe(mock);
-    }
   }
 
   /* 3. スクロールでふわっと出す */

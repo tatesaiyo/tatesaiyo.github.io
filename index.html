@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=3">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body id="top">
@@ -108,55 +108,20 @@
 
       <div class="hero__phone">
         <span class="hanko" aria-hidden="true"><svg><use href="#hanko-tate"/></svg></span>
-        <!-- 実際のサンプル動画（mp4, 9:16）ができたら、下の .screen の中に
-             <video src="assets/sample.mp4" autoplay muted loop playsinline poster="..."></video>
-             を入れ、.clip の3つを消して差し替える -->
-        <div class="phone" id="mock" role="img" aria-label="サンプルショート動画のイメージ。ドライバーあるある、工場の1日、社長が語る うちの自慢 の3本が、テロップ付きで順に再生されます。">
+        <!-- 最初の画面のサンプル：本人が集めた参考動画（TikTok公式の埋め込み）。タブで切り替える -->
+        <div class="phone phone--live" id="mock">
           <div class="screen">
-            <span class="imgtag">イメージ</span>
-            <div class="clip clip--drive is-on" data-clip="0">
-              <div class="clip__bg"><svg><use href="#art-drive"/></svg></div>
-              <p class="hook"><span>ドライバーあるある</span></p>
-              <div class="caps">
-                <p class="cap is-on">信号が全部<br><em>青</em>だった日</p>
-                <p class="cap">それ、<br><em>ちょっと嬉しい</em></p>
-                <p class="cap">分かる人は<br><em>いいね</em>で</p>
-              </div>
-            </div>
-            <div class="clip clip--factory" data-clip="1">
-              <div class="clip__bg"><svg><use href="#art-factory"/></svg></div>
-              <p class="hook"><span>工場の1日</span></p>
-              <div class="caps">
-                <p class="cap"><em>8:30</em><br>朝礼からスタート</p>
-                <p class="cap">お昼は<br><em>みんなで</em></p>
-                <p class="cap"><em>定時</em>で<br>帰れます</p>
-              </div>
-            </div>
-            <div class="clip clip--boss" data-clip="2">
-              <div class="clip__bg"><svg><use href="#art-boss"/></svg></div>
-              <p class="hook"><span>社長が語る、</span><br><span>うちの自慢</span></p>
-              <div class="caps">
-                <p class="cap">うちの<br><em>自慢</em>は…</p>
-                <p class="cap">新人に<br><em>先輩がつく</em>こと</p>
-                <p class="cap">一緒に<br><em>働きませんか</em></p>
-              </div>
-            </div>
-            <div class="side" aria-hidden="true">
-              <span><svg><use href="#i-heart"/></svg>いいね</span>
-              <span><svg><use href="#i-comment"/></svg>コメ</span>
-              <span><svg><use href="#i-save"/></svg>保存</span>
-              <span><svg><use href="#i-share"/></svg>共有</span>
-            </div>
-            <p class="meta" aria-hidden="true"><b>@御社のアカウント</b><small>#採用 #求人 #地元で働く</small></p>
-            <div class="bar" aria-hidden="true"><i></i></div>
+            <iframe id="mock-player" src="https://www.tiktok.com/player/v1/7650693660157168916?music_info=0&amp;description=0&amp;rel=0&amp;loop=1&amp;autoplay=1&amp;muted=1" title="参考動画（TikTok）" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
           </div>
         </div>
-        <div class="tabs" role="group" aria-label="サンプルを切り替える">
-          <button type="button" data-go="0" aria-pressed="true">あるある</button>
-          <button type="button" data-go="1" aria-pressed="false">1日密着</button>
-          <button type="button" data-go="2" aria-pressed="false">社長が語る</button>
+        <div class="tabs" role="group" aria-label="参考動画を切り替える">
+          <button type="button" data-vid="7650693660157168916" data-who="インターオートさま（運送）・再生 約210万回" aria-pressed="true">あるある</button>
+          <button type="button" data-vid="7647741111246556424" data-who="南建設さま（建設）・再生 約27.4万回" aria-pressed="false">1日密着</button>
+          <button type="button" data-vid="7486414753980566802" data-who="しんぽ社長（足場）・再生 約350万回" aria-pressed="false">社長が語る</button>
+          <button type="button" data-vid="7688330190065257735" data-who="しゅん先生（税理士）・再生 約33.2万回" aria-pressed="false">事務の寸劇</button>
         </div>
-        <p class="hero__note">※ 動きのイメージです（実際の納品物ではありません）</p>
+        <p class="hero__who" id="mock-who">インターオートさま（運送）・再生 約210万回</p>
+        <p class="hero__note">※ 各社さまがTikTokで公開している動画です（タテ採用の制作物ではありません）</p>
       </div>
     </div>
 
@@ -475,6 +440,6 @@
   <small>30分のオンライン相談から</small>
 </div>
 
-<script src="assets/main.js" defer></script>
+<script src="assets/main.js?v=3" defer></script>
 </body>
 </html>
